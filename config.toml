@@ -1,6 +1,6 @@
-baseURL = "https://User-Name-netizen.github.io/fcj.nguyentanthanh/"
+baseURL = "https://user-name-netizen.github.io/fcj.nguyentanthanh/"
 relativeURLs = false
-canonifyURLs = false
+canonifyURLs = true
 defaultContentLanguage = "en"
 
 # Change the default theme to be use when building the site with Hugo
